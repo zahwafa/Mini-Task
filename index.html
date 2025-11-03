@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Test</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: url("assets/bg.png");
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      .container {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .profile-name {
+        top: 15%;
+        left: 70%;
+        width: 250px;
+        height: auto;
+        z-index: 1;
+      }
+
+      .couple-photo {
+        position: absolute;
+        width: 750px;
+        height: 950px;
+        z-index: 1;
+        position: relative;
+      }
+
+      .flower-left {
+        position: absolute;
+        bottom: 7%;
+        left: 25%;
+        width: 220px;
+        height: auto;
+        z-index: 2;
+      }
+
+      .flower-right {
+        position: absolute;
+        bottom: 5%;
+        right: 1%;
+        width: 180px;
+        height: auto;
+        z-index: 2;
+      }
+
+      .flower-bottom {
+        position: absolute;
+        bottom: 1%;
+        left: 65%;
+        transform: rotate(180deg);
+        width: 250px;
+        height: auto;
+        z-index: 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="assets/profile-name.svg"
+        alt="Nama Pengantin"
+        class="profile-name"
+      />
+
+      <img
+        src="assets/ptm-profile-03.jpg"
+        alt="Foto Pengantin"
+        class="couple-photo"
+      />
+
+      <img src="assets/km-flower-03.png" alt="Bunga Kiri" class="flower-left" />
+      <img
+        src="assets/km-flower-04.png"
+        alt="Bunga Kanan"
+        class="flower-right"
+      />
+      <img
+        src="assets/km-flower-05.png"
+        alt="Bunga Bawah"
+        class="flower-bottom"
+      />
+    </div>
+  </body>
+</html>
